@@ -1,0 +1,13 @@
+Ligand,MW,LogP,HBD,HBA,TPSA,RotB,Lipinski_Viol,PAINS
+silybin,482.44,2.36,5,10,155.14,4,0,PASS
+EGCG,458.38,2.23,8,11,197.37,3,2,catechol_A(92)
+berberine,336.37,3.1,0,4,40.8,2,0,PASS
+luteolin,286.24,2.28,4,6,111.13,1,0,catechol_A(92)
+piperine,285.34,3.0,0,3,38.77,3,0,PASS
+apigenin,270.24,2.58,3,5,90.9,1,0,PASS
+quercetin,302.24,1.99,5,7,131.36,1,0,catechol_A(92)
+withanolide_A,482.66,5.02,1,5,76.13,2,1,PASS
+cyanidin_3_glucoside,449.39,0.38,8,10,191.6,4,1,catechol_A(92)
+curcumin,368.39,3.37,2,6,93.06,8,0,PASS
+delphinidin_3_glucoside,465.39,0.09,9,11,211.83,4,2,catechol_A(92)
+resveratrol,228.25,2.97,3,3,60.69,2,0,PASS
