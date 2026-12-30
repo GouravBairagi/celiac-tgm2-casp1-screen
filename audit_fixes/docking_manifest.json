@@ -1,0 +1,115 @@
+[
+  {
+    "log": "04_redock/out/ATP_3LY6_redock.log",
+    "receptor": "02_pdbs/pdbqt/TGM2_3LY6_A.pdbqt",
+    "ligand": "04_redock/ref_ligands/ATP_3LY6.pdbqt",
+    "center": [
+      "81.94",
+      "-4.27",
+      "2.26"
+    ],
+    "size": [
+      "22",
+      "22",
+      "22"
+    ],
+    "spacing": "0.375",
+    "exhaustiveness": "16",
+    "seed": "1323598611",
+    "mode1_kcal_mol": "-5.206"
+  },
+  {
+    "log": "04_redock/out/ATP_3LY6_redock_charged.log",
+    "receptor": "02_pdbs/pdbqt/TGM2_3LY6_A.pdbqt",
+    "ligand": "04_redock/ref_ligands/ATP_3LY6.pdbqt",
+    "center": [
+      "81.94",
+      "-4.27",
+      "2.26"
+    ],
+    "size": [
+      "22",
+      "22",
+      "22"
+    ],
+    "spacing": "0.375",
+    "exhaustiveness": "16",
+    "seed": "1372218560",
+    "mode1_kcal_mol": "-5.085"
+  },
+  {
+    "log": "04_redock/out/P7S_6PZP_redock.log",
+    "receptor": "02_pdbs/pdbqt/CASP1_6PZP_AB.pdbqt",
+    "ligand": "04_redock/ref_ligands/P7S_6PZP.pdbqt",
+    "center": [
+      "-1.18",
+      "-32.77",
+      "7.85"
+    ],
+    "size": [
+      "22",
+      "22",
+      "22"
+    ],
+    "spacing": "0.375",
+    "exhaustiveness": "16",
+    "mode1_kcal_mol": "-5.381"
+  },
+  {
+    "log": "04_redock/out/P7S_6PZP_redock_charged.log",
+    "receptor": "02_pdbs/pdbqt/CASP1_6PZP_AB.pdbqt",
+    "ligand": "04_redock/ref_ligands/P7S_6PZP.pdbqt",
+    "center": [
+      "-1.18",
+      "-32.77",
+      "7.85"
+    ],
+    "size": [
+      "22",
+      "22",
+      "22"
+    ],
+    "spacing": "0.375",
+    "exhaustiveness": "16",
+    "seed": "696802938",
+    "mode1_kcal_mol": "-5.357"
+  },
+  {
+    "log": "04_redock/out_v2/ATP_3LY6_redock.log",
+    "receptor": "02_pdbs/pdbqt/TGM2_3LY6_A.pdbqt",
+    "ligand": "04_redock/ref_ligands/ATP_3LY6.pdbqt",
+    "center": [
+      "81.94",
+      "-4.27",
+      "2.26"
+    ],
+    "size": [
+      "22",
+      "22",
+      "22"
+    ],
+    "spacing": "0.375",
+    "exhaustiveness": "16",
+    "seed": "42",
+    "mode1_kcal_mol": "-5.404"
+  },
+  {
+    "log": "04_redock/out_v2/P7S_6PZP_redock.log",
+    "receptor": "02_pdbs/pdbqt/CASP1_6PZP_AB.pdbqt",
+    "ligand": "04_redock/ref_ligands/P7S_6PZP.pdbqt",
+    "center": [
+      "-1.18",
+      "-32.77",
+      "7.85"
+    ],
+    "size": [
+      "22",
+      "22",
+      "22"
+    ],
+    "spacing": "0.375",
+    "exhaustiveness": "16",
+    "seed": "42",
+    "mode1_kcal_mol": "-5.451"
+  }
+]

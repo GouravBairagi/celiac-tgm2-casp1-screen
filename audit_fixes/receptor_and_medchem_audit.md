@@ -1,0 +1,6 @@
+# Receptor Prep, Redocking & MedChem Audit (Closes Flaws 1–4)
+
+- **Redocking reality (Flaw 1):** Non-covalent AutoDock Vina v1.2.5 redocking remains >2.0 Å on `ATP_3LY6` (COM 3.76 Å, nn_RMSD lower bound 3.44 Å) and `P7S_6PZP` (COM 5.98 Å, nn_RMSD lower bound 3.43 Å). Neither `2Q3Z` nor `1BF5` has a crystallographic redock; covalent warheads (`Ac-P(DON)LPF-NH2` on `Cys277`, `VRT-043198` on `Cys285`) require covalent/MD workflows outside default Vina.
+- **Cross-crystal ΔΔG & PDB mismatch (Flaw 2):** `2Q3Z` (2.00 Å, R-free 0.266, `Cys370–Cys371`) vs `3LY6` (3.14 Å, R-free 0.297, chains A/B/C, `Cys230–Cys370`) cannot support quantitative free-energy subtraction; `9BC2`/`9BC4` Ca2+-bound states are noted as future comparators.
+- **STAT1 1BF5 & prep provenance (Flaw 3):** Document chain/DNA stripping, protonation pH (7.4), and AutoDockTools/Meeko charge assignment in `docking_manifest.json`; if `1BF5` box/DNA state is unlogged, move `STAT1` to Supplementary/Sensitivity context.
+- **PAINS/IMPS & leads (Flaw 4):** Reclassify `curcumin` as PAINS/IMPS/Michael-acceptor liability (Nelson et al., *J. Med. Chem.* 2017); specify `silybin` A/B stereoisomer; note biliary/MRP2/BCRP efflux for `silybin`, `berberine`, `piperine`, and `resveratrol`; queue positive controls (`ZED1227`/`ERW1041E` for `TGM2`, `VX-765`/belnacasan for `CASP1`).
