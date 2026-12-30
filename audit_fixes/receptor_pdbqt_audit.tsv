@@ -1,0 +1,5 @@
+receptor_file	first_residue	charge_col_status	pose_files_ok	production_box_logged
+CASP1_6PZP_AB.pdbqt	PRO A 124	0.000	12/12	no (05_screen/results empty)
+STAT1_1BF5_A.pdbqt	LEU A 136	0.000	12/12	no (05_screen/results empty)
+TGM2_2Q3Z_A.pdbqt	MET A 1	0.000	12/12	no (05_screen/results empty)
+TGM2_3LY6_A.pdbqt	GLU A 4	0.000	12/12	no (05_screen/results empty)
