@@ -1,0 +1,37 @@
+gsm,title,char_1,char_2,char_3,char_4,char_5
+GSM3057759,Celiac Disease [C34],tissue: intestinal mucus,group: CeD,age: 40,hla-dq2/dq8: positive,gender: Male
+GSM3057760,Celiac Disease [C184],tissue: intestinal mucus,group: CeD,age: 21,hla-dq2/dq8: positive,gender: Male
+GSM3057761,Celiac Disease [C153],tissue: intestinal mucus,group: CeD,age: 23,hla-dq2/dq8: positive,gender: Male
+GSM3057762,Celiac Disease [C206],tissue: intestinal mucus,group: CeD,age: 21,hla-dq2/dq8: positive,gender: Female
+GSM3057763,Celiac Disease [C166],tissue: intestinal mucus,group: CeD,age: 23,hla-dq2/dq8: positive,gender: Female
+GSM3057764,Celiac Disease [C46],tissue: intestinal mucus,group: CeD,age: 17,hla-dq2/dq8: positive,gender: Female
+GSM3057765,Celiac Disease [C142],tissue: intestinal mucus,group: CeD,age: 19,hla-dq2/dq8: positive,gender: Male
+GSM3057766,Celiac Disease [C138],tissue: intestinal mucus,group: CeD,age: 21,hla-dq2/dq8: positive,gender: Male
+GSM3057767,Celiac Disease [C98],tissue: intestinal mucus,group: CeD,age: 18,hla-dq2/dq8: positive,gender: Female
+GSM3057768,Celiac Disease [C91],tissue: intestinal mucus,group: CeD,age: 20,hla-dq2/dq8: positive,gender: Male
+GSM3057769,Celiac Disease [C150],tissue: intestinal mucus,group: CeD,age: 19,hla-dq2/dq8: positive,gender: Female
+GSM3057770,Celiac Disease [C139],tissue: intestinal mucus,group: CeD,age: 32,hla-dq2/dq8: positive,gender: Male
+GSM3057771,Control [C179],tissue: intestinal mucus,group: control,age: 38,hla-dq2/dq8: positive,gender: Male
+GSM3057772,Control [C189],tissue: intestinal mucus,group: control,age: 42,hla-dq2/dq8: positive,gender: Male
+GSM3057773,Control [C89],tissue: intestinal mucus,group: control,age: 27,hla-dq2/dq8: positive,gender: Male
+GSM3057774,Control [C77],tissue: intestinal mucus,group: control,age: 27,hla-dq2/dq8: positive,gender: Male
+GSM3057775,Control [C71],tissue: intestinal mucus,group: control,age: 21,hla-dq2/dq8: positive,gender: Male
+GSM3057776,Control [C136],tissue: intestinal mucus,group: control,age: 28,hla-dq2/dq8: positive,gender: Male
+GSM3057777,Control [C74],tissue: intestinal mucus,group: control,age: 27,hla-dq2/dq8: negative,gender: Male
+GSM3057778,Control [C146],tissue: intestinal mucus,group: control,age: 32,hla-dq2/dq8: negative,gender: Female
+GSM3057779,Control [C78],tissue: intestinal mucus,group: control,age: 26,hla-dq2/dq8: negative,gender: Male
+GSM3057780,Control [C141],tissue: intestinal mucus,group: control,age: 23,hla-dq2/dq8: negative,gender: Male
+GSM3057781,Control [C157],tissue: intestinal mucus,group: control,age: 28,hla-dq2/dq8: negative,gender: Female
+GSM3057782,Control [C73],tissue: intestinal mucus,group: FDR,age: 25,hla-dq2/dq8: negative,gender: Male
+GSM3057783,First Degree Relatives of patients with Celiac [C28],tissue: intestinal mucus,group: FDR,age: 32,hla-dq2/dq8: positive,gender: Female
+GSM3057784,First Degree Relatives of patients with Celiac [C76],tissue: intestinal mucus,group: FDR,age: 32,hla-dq2/dq8: positive,gender: Female
+GSM3057785,First Degree Relatives of patients with Celiac [C92],tissue: intestinal mucus,group: FDR,age: 17,hla-dq2/dq8: positive,gender: Male
+GSM3057786,First Degree Relatives of patients with Celiac [C94],tissue: intestinal mucus,group: FDR,age: 42,hla-dq2/dq8: positive,gender: Male
+GSM3057787,First Degree Relatives of patients with Celiac [C95],tissue: intestinal mucus,group: FDR,age: 35,hla-dq2/dq8: positive,gender: Male
+GSM3057788,First Degree Relatives of patients with Celiac [C123],tissue: intestinal mucus,group: FDR,age: 32,hla-dq2/dq8: positive,gender: Female
+GSM3057789,First Degree Relatives of patients with Celiac [C134],tissue: intestinal mucus,group: FDR,age: 18,hla-dq2/dq8: positive,gender: Female
+GSM3057790,First Degree Relatives of patients with Celiac [C135],tissue: intestinal mucus,group: FDR,age: 42,hla-dq2/dq8: positive,gender: Female
+GSM3057791,First Degree Relatives of patients with Celiac [C144],tissue: intestinal mucus,group: FDR,age: 42,hla-dq2/dq8: positive,gender: Male
+GSM3057792,First Degree Relatives of patients with Celiac [C152],tissue: intestinal mucus,group: FDR,age: 21,hla-dq2/dq8: positive,gender: Male
+GSM3057793,First Degree Relatives of patients with Celiac [C229],tissue: intestinal mucus,group: FDR,age: 42,hla-dq2/dq8: positive,gender: Female
+GSM3057794,First Degree Relatives of patients with Celiac [C167],tissue: intestinal mucus,group: FDR,age: 42,hla-dq2/dq8: positive,gender: Female
