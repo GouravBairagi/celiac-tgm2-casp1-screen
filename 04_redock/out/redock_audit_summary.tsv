@@ -1,0 +1,3 @@
+ligand_receptor	grid_center_xyz	grid_size_A	mode1_kcal_mol	ref_com_xyz	mode1_com_xyz	com_shift_A
+ATP_3LY6	81.94,-4.27,2.26	22x22x22	-5.085	82.04,-4.22,2.42	78.23,-3.92,3.26	3.91
+P7S_6PZP	-1.18,-32.77,7.85	22x22x22	-5.357	-1.38,-32.77,7.76	0.35,-26.88,6.83	6.21
