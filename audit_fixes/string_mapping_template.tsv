@@ -1,5 +1,5 @@
-gene_symbol	mapped_to_string	string_id_or_alias	notes
-UNMAPPED_1	no	TBD	Verify against HGNC / NCBI Gene alias table
-UNMAPPED_2	no	TBD	Verify against HGNC / NCBI Gene alias table
-UNMAPPED_3	no	TBD	Verify against HGNC / NCBI Gene alias table
-UNMAPPED_4	no	TBD	Verify against HGNC / NCBI Gene alias table
+query_index	gene_symbol	mapped_to_string	string_id_or_alias	notes
+6	HLA-DRB4	no	unmapped_in_string_98	HLA class II beta chain paralog (between GBP4 and E2F5)
+17	HCP5	no	unmapped_in_string_98	HLA complex P5 non-coding transcript (between CASP1 and ACOT7)
+43	LOC100419583	no	unmapped_in_string_98	Uncharacterized locus/alias (between UBE2L6 and IFI44)
+85	LDHB	no	unmapped_in_string_98	Lactate dehydrogenase B (between NUSAP1 and SLC38A1)
