@@ -18,3 +18,6 @@ Cross-cohort transcriptomics and structure-based virtual screening outputs for t
 - `03_ligands/` — Prepared ligands
 - `04_redock/` — Reference-ligand redocking outputs
 - `05_screen/` — Vina matrix, RDKit ADMET/PAINS CSV, poses, complexes, and `Fig5_docking_interactions.png`
+
+## Preprint
+Bairagi, G. (2026). *Integrative Transcriptomics and Audited Rigid-Receptor Virtual Screening of Natural-Product Candidates Targeting TGM2 and CASP1 in Celiac Disease* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25826265
